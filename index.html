@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EverAfter | Wedding Planner</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Ever<span>After.</span></h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">CREATING UNFORGETTABLE MOMENTS</p>
+            <h1>Your Dream Wedding,<br>
+                <span>Our Perfect Planning.</span>
+            </h1>
+            <p>
+                We turn your beautiful love story into a magical
+                celebration with elegant designs and perfect planning.
+            </p>
+            <a href="#contact" class="btn">Plan Your Wedding ↗</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about section" id="about">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=900"
+                 alt="Beautiful wedding ceremony">
+        </div>
+
+        <div class="about-content">
+            <p class="subtitle">ABOUT OUR BRAND</p>
+            <h2>Making Every Moment <span>Magical.</span></h2>
+
+            <p>
+                EverAfter is a creative wedding and event planning
+                brand dedicated to designing unforgettable celebrations.
+                From intimate ceremonies to grand weddings, we handle
+                every detail with creativity and passion.
+            </p>
+
+            <div class="stats">
+                <div>
+                    <h3>120+</h3>
+                    <p>Events Planned</p>
+                </div>
+                <div>
+                    <h3>98%</h3>
+                    <p>Happy Clients</p>
+                </div>
+                <div>
+                    <h3>5+</h3>
+                    <p>Years Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services section" id="services">
+        <div class="section-heading">
+            <p class="subtitle">WHAT WE OFFER</p>
+            <h2>Our Exclusive Services</h2>
+        </div>
+
+        <div class="service-grid">
+            <div class="service-card">
+                <span>01</span>
+                <h3>Wedding Planning</h3>
+                <p>Complete wedding planning from concept to celebration.</p>
+            </div>
+
+            <div class="service-card">
+                <span>02</span>
+                <h3>Venue Decoration</h3>
+                <p>Beautiful stage designs and elegant venue decorations.</p>
+            </div>
+
+            <div class="service-card">
+                <span>03</span>
+                <h3>Photography</h3>
+                <p>Capturing your precious moments and memories.</p>
+            </div>
+
+            <div class="service-card">
+                <span>04</span>
+                <h3>Corporate Events</h3>
+                <p>Professional arrangements for commercial events.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="portfolio section" id="projects">
+        <div class="section-heading">
+            <p class="subtitle">OUR RECENT WORK</p>
+            <h2>Beautiful Celebrations</h2>
+        </div>
+
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=800"
+                     alt="Wedding decoration">
+                <div class="portfolio-info">
+                    <h3>Royal Wedding</h3>
+                    <p>Luxury Celebration</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800"
+                     alt="Wedding table decoration">
+                <div class="portfolio-info">
+                    <h3>Elegant Reception</h3>
+                    <p>Classic Theme</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800"
+                     alt="Wedding event">
+                <div class="portfolio-info">
+                    <h3>Dream Ceremony</h3>
+                    <p>Outdoor Wedding</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section" id="contact">
+        <div class="section-heading">
+            <p class="subtitle">LET'S CREATE MAGIC</p>
+            <h2>Start Planning Your Event</h2>
+            <p>Tell us about your dream celebration.</p>
+        </div>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name">
+            <input type="email" id="email" placeholder="Email Address">
+
+            <select id="event">
+                <option value="">Select Event Type</option>
+                <option>Wedding</option>
+                <option>Reception</option>
+                <option>Engagement</option>
+                <option>Corporate Event</option>
+                <option>Birthday Party</option>
+            </select>
+
+            <textarea id="message" placeholder="Tell us about your event..."></textarea>
+
+            <button type="submit" class="btn">Send Inquiry ↗</button>
+
+            <p id="formMessage"></p>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2 class="logo">Ever<span>After.</span></h2>
+        <p>Creating memories that last forever.</p>
+        <p class="copyright">
+            © 2026 EverAfter Wedding Planner. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

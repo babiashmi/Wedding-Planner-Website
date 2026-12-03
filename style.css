@@ -1,0 +1,409 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #faf8f5;
+    color: #352923;
+}
+
+:root {
+    --gold: #b58a65;
+    --dark: #352923;
+    --cream: #faf8f5;
+}
+
+/* Navigation */
+header {
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 20px #00000008;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 22px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: var(--dark);
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--dark);
+    font-size: 13px;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.menu-btn {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* Hero */
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background:
+        linear-gradient(90deg, #241b18db, #241b1840),
+        url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1600')
+        center/cover;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 6vw, 70px);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero h1 span,
+.about-content h2 span {
+    color: #d5ad87;
+}
+
+.hero-content > p:not(.subtitle) {
+    color: #e5ddd7;
+    line-height: 1.9;
+    margin-bottom: 35px;
+    max-width: 520px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--gold);
+    color: white;
+    border: none;
+    padding: 16px 30px;
+    text-decoration: none;
+    font-family: inherit;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: var(--dark);
+    transform: translateY(-3px);
+}
+
+/* Common Sections */
+.section {
+    padding: 100px 10%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading h2,
+.about-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 43px);
+    margin-bottom: 15px;
+}
+
+/* About */
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+
+.about-content > p:not(.subtitle) {
+    line-height: 2;
+    color: #82766f;
+    margin: 25px 0;
+}
+
+.stats {
+    display: flex;
+    gap: 35px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.stats h3 {
+    font-size: 27px;
+    color: var(--gold);
+}
+
+.stats p {
+    font-size: 12px;
+    color: #81766e;
+}
+
+/* Services */
+.services {
+    background: #f0e9e1;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    background: white;
+    padding: 35px 25px;
+    border-bottom: 3px solid transparent;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 30px #0000000c;
+}
+
+.service-card span {
+    color: var(--gold);
+    font-size: 14px;
+}
+
+.service-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin: 25px 0 15px;
+}
+
+.service-card p {
+    color: #82766f;
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+/* Portfolio */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.portfolio-item {
+    position: relative;
+    overflow: hidden;
+    height: 380px;
+    background: #ddd;
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.portfolio-item:hover img {
+    transform: scale(1.1);
+}
+
+.portfolio-info {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 45px 20px 20px;
+    color: white;
+    background: linear-gradient(transparent, #000c);
+}
+
+.portfolio-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+}
+
+.portfolio-info p {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* Contact */
+.contact {
+    background: #f0e9e1;
+}
+
+.contact form {
+    max-width: 650px;
+    margin: auto;
+    display: grid;
+    gap: 18px;
+}
+
+.contact input,
+.contact select,
+.contact textarea {
+    width: 100%;
+    padding: 17px;
+    border: 1px solid #ded3c8;
+    background: white;
+    font-family: inherit;
+    outline: none;
+}
+
+.contact input:focus,
+.contact select:focus,
+.contact textarea:focus {
+    border-color: var(--gold);
+}
+
+.contact textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.contact form .btn {
+    font-size: 14px;
+}
+
+#formMessage {
+    color: #47754d;
+    font-size: 14px;
+}
+
+/* Footer */
+footer {
+    background: var(--dark);
+    text-align: center;
+    padding: 55px 20px;
+    color: #d8c9bd;
+}
+
+footer .logo {
+    color: white;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.copyright {
+    color: #a99a90;
+    margin-top: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about {
+        gap: 35px;
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        padding: 18px 20px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+        gap: 25px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 60px 7%;
+    }
+
+    .section {
+        padding: 70px 7%;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 350px;
+    }
+
+    .service-grid,
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-item {
+        height: 350px;
+    }
+
+    .stats {
+        gap: 25px;
+    }
+}
